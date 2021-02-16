@@ -1,0 +1,1 @@
+I'm not completely sure what I'd like to do as of right now, but I do really like data visualization. I like using a tool called windirstat that organizes your directories by how much space they take up on your hard drive. I also like this program called networx that shows you how much data you've sent and received on a computer, but the tool went paid a few years back.
